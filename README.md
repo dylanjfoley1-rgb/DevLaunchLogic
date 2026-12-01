@@ -21,13 +21,15 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 - Google Gemini LLM API
 
 ## How to run it
-Coming soon
+After loading the Steam games dataset, retrieve a Gemini API key from Google AI Studio and add the hidden code to the Colab Secrets tab under the name GOOGLE_API_KEY with enabled notebook access. Type your desired game genre into each function and click **Run all** to generate the market analysis and Gemini's strategy recommendation
 
 ## Example output
-Coming soon
+                            Free Games  Paid Games
+Average Reviews               59929.56    92890.67
+Median Positive Percentage       80.00       88.50
 
 ## AI Use Disclosure
-Coming soon
+I used Google Gemini to assist with debugging and explaining some code. I wrote the initial functions and modified the code when there were errors. I needed the most help with the last API function to figure out how to combine information from all three functions into one. I also used Gemini to help eliminate the free game cost from the average cost calculation to avoid misrepresenting the typical price of paid games and lowering the average. I worked to understand the purpose of each line and understand every line of code in my final submission.
 
 ## Author
 Dylan Foley
