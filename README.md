@@ -31,5 +31,8 @@ Median Positive Percentage       80.00       88.50
 ## AI Use Disclosure
 I used Google Gemini to assist with debugging and explaining some code. I wrote the initial functions and modified the code when there were errors. I needed the most help with the last API function to figure out how to combine information from all three functions into one. I also used Gemini to help eliminate the free game cost from the average cost calculation to avoid misrepresenting the typical price of paid games and lowering the average. I worked to understand the purpose of each line and understand every line of code in my final submission.
 
+## APP
+https://devlaunchlogic-lfvzuh2twg7hh7dpcxn6wd.streamlit.app/
+
 ## Author
 Dylan Foley
