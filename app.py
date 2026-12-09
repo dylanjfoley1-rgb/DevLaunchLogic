@@ -92,16 +92,20 @@ def get_recommendation(results_df):
     if not key:
         raise RuntimeError("GOOGLE_API_KEY is not set in Streamlit secrets.")
     client = genai.Client(api_key=key)
-    response = client.models.generate_content(
-        model=MODEL,
-        contents=(
-            "You are a game market analyst tool for a game developer evaluating "
-            f"Free-to-Play vs. Paid based on these results: {results_df.to_string()}."
-            "Give 2 sentences on what a developer should do strategically and "
-            "acknowledge any limitations"
-        ),
+    prompt = (
+        "You are a game market analyst tool for a game developer evaluating "
+        f"Free-to-Play vs. Paid based on these results: {results_df.to_string()}."
+        "Give 2 sentences on what a developer should do strategically and "
+        "acknowledge any limitations"
     )
-    return response.text
+    last_error = None
+    for model in MODELS:
+        try:
+            response = client.models.generate_content(model=model, contents=prompt)
+            return response.text
+        except Exception as e:
+            last_error = e
+    raise last_error
 
 
 # ---------------------------------------------------------------------------
