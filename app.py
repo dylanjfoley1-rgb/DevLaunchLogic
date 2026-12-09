@@ -7,7 +7,7 @@ import streamlit as st
 st.set_page_config(page_title="DevLaunchLogic", page_icon="🎮", layout="wide")
 
 CSV_PATH = Path(__file__).parent / "steam_games.csv"
-MODEL = "gemini-flash-lite-latest"
+MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"]
 
 
 @st.cache_data
